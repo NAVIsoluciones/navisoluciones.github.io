@@ -1,0 +1,25 @@
+{
+ "name": "Navi",
+ "short_name": "Navi",
+ "display": "standalone",
+ "theme_color": "#5ce3c2",
+ "background_color": "#ffffff",
+ "icons": [
+  {
+   "src": "navi-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "navi-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "navi-recorte-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

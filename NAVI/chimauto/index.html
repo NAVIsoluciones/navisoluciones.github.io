@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chimauto</title><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<link rel="icon" type="image/png" sizes="48x48" href="../iconos/chimauto-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../iconos/chimauto-192.png">
+<link rel="apple-touch-icon" href="../iconos/chimauto-180.png">
+<link rel="manifest" href="../iconos/chimauto.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Chimauto"><meta name="theme-color" content="#103a5c">
+<style>
+*{box-sizing:border-box;margin:0}
+body{font:17px/1.5 system-ui,-apple-system,sans-serif;color:#103a5c;background:#fff;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;padding:24px;text-align:center}
+img{width:min(64vw,240px)}
+.b{display:block;width:100%;max-width:340px;background:#a3303f;color:#fff;font-weight:700;text-decoration:none;padding:16px;border-radius:14px}
+div{max-width:340px;background:#eef3f8;border-radius:14px;padding:16px;text-align:left}
+</style>
+<script>
+// La clave de administración viaja detrás de # : no llega a este servidor ni está escrita aquí.
+var APP='https://script.google.com/macros/s/AKfycbxf_SGA5yzvPDzdwN1tbYhCIa5r6qYNTVRJRXqLMUePyUQIj1hVgid5NcaQZjxd2OUa/exec';
+var k='';
+try{k=localStorage.getItem('chimauto')||''}catch(e){}
+var m=/^#k=([a-z0-9]{20,})$/i.exec(location.hash);
+if(m){k=m[1];try{localStorage.setItem('chimauto',k)}catch(e){}}
+var destino=APP+(k?'?k='+k:'?reservar');
+if(/[?&]abrir/.test(location.search))location.replace(destino);
+// Lo que se guarda en la pantalla de inicio entra directo la próxima vez
+else history.replaceState(null,'','?abrir'+(k?'#k='+k:''));
+</script></head>
+<body><img src="../iconos/chimauto-512.png" alt="Chimauto, mecánica rápida">
+<a class="b" id="a" href="#">Abrir Chimauto</a>
+<div><b>Ponla en tu pantalla de inicio</b><br>iPhone: botón Compartir y «Añadir a pantalla de inicio».<br>Android: menú ⋮ y «Añadir a pantalla de inicio».</div>
+<script>document.getElementById('a').href=destino</script></body></html>

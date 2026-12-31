@@ -2,8 +2,8 @@
  "name": "Chimauto",
  "short_name": "Chimauto",
  "display": "browser",
- "theme_color": "#103a5c",
- "background_color": "#ffffff",
+ "theme_color": "#0f172a",
+ "background_color": "#0f172a",
  "icons": [
   {
    "src": "chimauto-192.png",
